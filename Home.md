@@ -12,6 +12,10 @@ Assuming you have downloaded [CTSE](https://github.com/lpzun/ctse), then
 
 >    make
 
+### Reproduce Experiments
+
+A more detailed instructions of reproducing our experiments can be found [here] (http://www.ccs.neu.edu/home/lpzun/tse/). 
+
 ## Contribute
 [Peizun Liu](https://github.com/lpzun) and [Thomas Wahl] (http://www.ccs.neu.edu/home/wahl/) are the main contributors. Peizun Liu is the main developer. 
 
