@@ -1,5 +1,5 @@
 ## Introduction
-TSE (**T**hread-**S**tate **E**quation) is a a coverability checker.
+TSE (**T**hread-**S**tate **E**quation) is a coverability checker.
 
 ## Get Started
 
