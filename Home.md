@@ -8,7 +8,7 @@ TSE (**T**hread-**S**tate **E**quation) is a coverability checker.
 
 **REMARK**: `master` is the official branch and all new contributions including bugfixes are added to `master` directly. A new branch `stable` that contains only stable commits is coming soon.
 
-Assuming you have downloaded [CUTR](https://github.com/lpzun/ctse), then 
+Assuming you have downloaded [CTSE](https://github.com/lpzun/ctse), then 
 
 >    make
 
